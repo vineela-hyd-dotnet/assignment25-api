@@ -1,0 +1,25 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.book-list{
+  background-color: antiquewhite;
+  color: black;
+  padding: 75px;
+  border-radius: 22px;
+ 
+
+}
+
+.btns button{
+  margin-right: 15px;
+  
+}
+
+.btnadd {
+  background-color: antiquewhite;
+  color: black;
+
+}
